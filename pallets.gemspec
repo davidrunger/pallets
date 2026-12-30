@@ -22,4 +22,5 @@ Gem::Specification.new do |spec|
 
   spec.add_dependency 'redis', '~> 5.0'
   spec.add_dependency 'msgpack'
+  spec.add_dependency 'tsort'
 end
